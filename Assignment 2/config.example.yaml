@@ -1,0 +1,5 @@
+# Copy to config.yaml and fill in. NEVER commit config.yaml.
+base_url: "https://unknown-world-tun8.onrender.com"
+team_id: "cozymind"
+api_key: "PASTE_YOUR_TEAM_API_KEY_HERE"
+timeout: 30.0
