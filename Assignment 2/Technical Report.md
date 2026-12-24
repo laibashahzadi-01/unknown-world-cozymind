@@ -1,7 +1,7 @@
 Technical Report: CozyMind
 
-Team Members: [Fill Member Names]
-Instructor: Abdullah Bajwa
+Team Members:Laiba Shahzadi & Shanzah Sagheer 
+Instructor: Abdullah Bajwa 
 
 1. System Architecture
 
@@ -21,16 +21,17 @@ Agents operate within a single process, sharing sensor rays, candidate tracks, a
 
 
 Stage	Discovered	Steps	Agents Destroyed	Code Version / Notes
+
 Easy
-	8/8	313	[Fill]	[Fill runner & code version]
+	         8/8	   313	  [Fill]	[Fill runner & code version]
 Moderate
-	6/8	500	[Fill]	[Fill runner & code version]
+	         6/8   	   500 	  [Fill]	[Fill runner & code version]
 Intermediate
-	6/8	500	0	Pairwise triangulation
+           	6/8 	   500	    0	     Pairwise triangulation
 Hard
-	1/8	500	1	Pairwise triangulation
+        	1/8	       500	    1        Pairwise triangulation
 Expert
-	8/8	160	0	RANSAC triangulation
+	        8/8	       160	    0	     RANSAC triangulation
 
 
 5. Engineering Challenges & Debugging
